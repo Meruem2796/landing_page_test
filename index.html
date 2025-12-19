@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agri-Tech Bénin - Révolutionner l'agriculture béninoise avec la technologie">
+    <title>Agri-Tech Bénin | Cultivons l'avenir avec la technologie</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Animated Gradient -->
+    <div class="gradient-bg"></div>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav glass-card">
+            <div class="nav-brand">
+                <span class="brand-icon">🌾</span>
+                <span class="brand-text">Agri-Tech Bénin</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#apropos" class="nav-link">À propos</a></li>
+                <li><a href="#simulateur" class="nav-link">Simulateur</a></li>
+                <li><a href="#avantages" class="nav-link">Avantages</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-highlight">Cultivons</span> l'avenir du Bénin
+                        <span class="title-accent">avec la technologie</span>
+                    </h1>
+                    <p class="hero-description">
+                        Agri-Tech Bénin révolutionne l'agriculture béninoise en combinant tradition et innovation. 
+                        Notre plateforme connecte les agriculteurs aux technologies de pointe pour optimiser les rendements 
+                        et augmenter les revenus.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#simulateur" class="btn btn-primary">Calculer mes revenus</a>
+                        <a href="#apropos" class="btn btn-secondary">En savoir plus</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item glass-card">
+                            <span class="stat-number">+85%</span>
+                            <span class="stat-label">Rendement</span>
+                        </div>
+                        <div class="stat-item glass-card">
+                            <span class="stat-number">2500+</span>
+                            <span class="stat-label">Agriculteurs</span>
+                        </div>
+                        <div class="stat-item glass-card">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Départements</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper glass-card">
+                        <img src="images/hero-tech-farming.png" alt="Technologies agricoles au Bénin" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notre Mission</h2>
+                <p class="section-subtitle">Transformer l'agriculture traditionnelle en agriculture intelligente</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper glass-card">
+                        <img src="images/about-smart-farming.png" alt="Agriculture intelligente" loading="lazy">
+                    </div>
+                </div>
+                <div class="about-text glass-card">
+                    <h3>Une révolution agricole au Bénin</h3>
+                    <p>
+                        Chez Agri-Tech Bénin, nous croyons que l'avenir de l'agriculture réside dans l'union parfaite 
+                        entre le savoir-faire ancestral et les technologies modernes.
+                    </p>
+                    <p>
+                        Notre plateforme offre aux agriculteurs béninois un accès simplifié aux outils numériques, 
+                        aux données météorologiques en temps réel, et aux meilleures pratiques agricoles pour maximiser 
+                        leurs récoltes tout en préservant l'environnement.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">📊</span>
+                            <span>Analyse de données précises</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🌤️</span>
+                            <span>Prévisions météo locales</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🤝</span>
+                            <span>Réseau de partenaires</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Revenue Simulator Section -->
+    <section id="simulateur" class="simulator">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simulateur de Revenus</h2>
+                <p class="section-subtitle">Estimez vos revenus agricoles potentiels</p>
+            </div>
+            <div class="simulator-wrapper glass-card">
+                <div class="simulator-visual">
+                    <div class="visual-decoration">
+                        <div class="decoration-circle"></div>
+                        <div class="decoration-circle"></div>
+                        <div class="decoration-circle"></div>
+                    </div>
+                    <div class="visual-icon">🌾</div>
+                    <p class="visual-text">Calculez votre potentiel de revenus basé sur votre surface cultivable</p>
+                </div>
+                <div class="simulator-form">
+                    <div class="form-group">
+                        <label for="hectares" class="form-label">
+                            Surface cultivable (hectares)
+                        </label>
+                        <div class="input-wrapper">
+                            <input 
+                                type="number" 
+                                id="hectares" 
+                                class="form-input" 
+                                placeholder="Ex: 5" 
+                                min="0.1" 
+                                max="10000" 
+                                step="0.1"
+                                aria-describedby="hectares-help"
+                            >
+                            <span class="input-unit">ha</span>
+                        </div>
+                        <small id="hectares-help" class="form-help">
+                            Entrez la surface de votre terrain en hectares
+                        </small>
+                    </div>
+                    <button id="calculateBtn" class="btn btn-calculate">
+                        <span class="btn-text">Calculer mes revenus</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <div id="result" class="result" style="display: none;">
+                        <div class="result-content glass-card">
+                            <div class="result-label">Revenu estimé annuel</div>
+                            <div id="resultValue" class="result-value">0 FCFA</div>
+                            <div class="result-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Surface:</span>
+                                    <span id="resultHectares" class="detail-value">0 ha</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Rendement:</span>
+                                    <span class="detail-value">1020 kg/ha</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Taux d'efficacité:</span>
+                                    <span class="detail-value">85%</span>
+                                </div>
+                            </div>
+                            <p class="result-note">
+                                💡 Estimation basée sur nos données agricoles optimisées avec Agri-Tech Bénin
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="avantages" class="advantages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pourquoi Agri-Tech Bénin ?</h2>
+                <p class="section-subtitle">Des avantages concrets pour votre exploitation</p>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-card glass-card">
+                    <div class="advantage-icon">🌱</div>
+                    <h3 class="advantage-title">Rendements optimisés</h3>
+                    <p class="advantage-description">
+                        Augmentez vos rendements jusqu'à 85% grâce à nos recommandations personnalisées 
+                        et nos outils d'analyse de sol.
+                    </p>
+                </div>
+                <div class="advantage-card glass-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3 class="advantage-title">Suivi en temps réel</h3>
+                    <p class="advantage-description">
+                        Accédez à toutes vos données agricoles depuis votre smartphone. 
+                        Météo, irrigation, croissance des cultures.
+                    </p>
+                </div>
+                <div class="advantage-card glass-card">
+                    <div class="advantage-icon">💰</div>
+                    <h3 class="advantage-title">Revenus maximisés</h3>
+                    <p class="advantage-description">
+                        Optimisez vos coûts et augmentez vos profits grâce à une gestion intelligente 
+                        de vos ressources.
+                    </p>
+                </div>
+                <div class="advantage-card glass-card">
+                    <div class="advantage-icon">🤝</div>
+                    <h3 class="advantage-title">Accompagnement personnalisé</h3>
+                    <p class="advantage-description">
+                        Bénéficiez du soutien de nos agronomes experts et rejoignez une communauté 
+                        d'agriculteurs innovants.
+                    </p>
+                </div>
+                <div class="advantage-card glass-card">
+                    <div class="advantage-icon">🌍</div>
+                    <h3 class="advantage-title">Agriculture durable</h3>
+                    <p class="advantage-description">
+                        Adoptez des pratiques respectueuses de l'environnement tout en améliorant 
+                        votre productivité.
+                    </p>
+                </div>
+                <div class="advantage-card glass-card">
+                    <div class="advantage-icon">📈</div>
+                    <h3 class="advantage-title">Analyses prédictives</h3>
+                    <p class="advantage-description">
+                        Anticipez les variations de marché et optimisez vos périodes de récolte 
+                        avec notre IA agricole.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content glass-card">
+                <h2 class="cta-title">Prêt à transformer votre agriculture ?</h2>
+                <p class="cta-description">
+                    Rejoignez les milliers d'agriculteurs béninois qui ont déjà fait le choix de l'innovation
+                </p>
+                <div class="cta-buttons">
+                    <a href="#simulateur" class="btn btn-primary btn-large">Essayer le simulateur</a>
+                    <a href="#contact" class="btn btn-secondary btn-large">Nous contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content glass-card">
+                <div class="footer-section">
+                    <h3 class="footer-title">
+                        <span class="brand-icon">🌾</span>
+                        Agri-Tech Bénin
+                    </h3>
+                    <p class="footer-description">
+                        Révolutionner l'agriculture béninoise avec la technologie
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">📱</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#simulateur">Simulateur</a></li>
+                        <li><a href="#avantages">Avantages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>📍 Cotonou, Bénin</li>
+                        <li>📧 contact@agritech-benin.bj</li>
+                        <li>📞 +229 XX XX XX XX</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="footer-newsletter-text">
+                        Recevez nos actualités et conseils agricoles
+                    </p>
+                    <form class="newsletter-form">
+                        <input 
+                            type="email" 
+                            placeholder="Votre email" 
+                            class="newsletter-input"
+                            aria-label="Email pour la newsletter"
+                        >
+                        <button type="submit" class="newsletter-btn">S'inscrire</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Agri-Tech Bénin. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top glass-card" aria-label="Retour en haut">
+        ↑
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
